@@ -10,3 +10,8 @@ Code selection:
 * `aB` - a block with {}
 * `ib` - inner block with ()
 * `iB` - inner block with {}
+
+### Special
+#### Quickfix
+* `:cope[n]`
+* `:ccl[ose]`
