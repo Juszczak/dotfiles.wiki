@@ -11,6 +11,11 @@ Code selection:
 * `vib` - inner block with ()
 * `viB` - inner block with {}
 
+Strings:
+* `vi'` - select `'string'`
+* `vi"`
+* `vi>`
+
 ### Special
 #### Quickfix
 * `:cope[n]`
