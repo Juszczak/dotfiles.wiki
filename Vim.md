@@ -6,10 +6,10 @@ HTML tags selection:
 * `vit` - _inner tag block_
 
 Code selection:
-* `ab` - a block with ()
-* `aB` - a block with {}
-* `ib` - inner block with ()
-* `iB` - inner block with {}
+* `vab` - a block with ()
+* `vaB` - a block with {}
+* `vib` - inner block with ()
+* `viB` - inner block with {}
 
 ### Special
 #### Quickfix
