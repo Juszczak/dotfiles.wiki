@@ -1,3 +1,5 @@
+### Visual
+
 HTML tags selection:
 
 * `vat` - _a tag block_
