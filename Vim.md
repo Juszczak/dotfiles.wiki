@@ -5,19 +5,27 @@
 
 HTML tags selection:
 
-* `vat` - _a tag block_
-* `vit` - _inner tag block_
+* `vat` - _**a** **t**ag block_
+* `vit` - _**i**nner **t**ag block_
 
 Code selection:
-* `vab` - a block with ()
-* `vaB` - a block with {}
-* `vib` - inner block with ()
-* `viB` - inner block with {}
+* `vab` - **a** **b**lock with ()
+* `vaB` - **a** **b**lock with {}
+* `vib` - **i**nner **b**lock with ()
+* `viB` - **i**nner **b**lock with {}
 
-Strings:
-* `vi'` - select `'string'`
-* `vi"`
+Strings: [**i**/**a**]
+* `vi'` - select **i**nner `'string'` without `''`
+* `va'` - select **a** `'string'` with `''`
+* `vi"` - select **i**nner `"string"`
 * `vi>`
+
+### Fold [**z**]
+* `zf` - create **f**old (motion/visual)
+* `zF` - create **f**old (count)
+* `zd` - **d**elete fold under the cursor
+* `zD` - **d**elete fold under the cursor recursively
+* `zE` - **e**liminate
 
 ### Special
 #### Quickfix
