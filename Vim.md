@@ -1,3 +1,6 @@
+### Normal
+* `gf` - _goto file_ 
+
 ### Visual
 
 HTML tags selection:
