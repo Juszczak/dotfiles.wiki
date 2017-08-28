@@ -28,6 +28,11 @@ Strings: [**i**/**a**]
 * `zE` - **e**liminate
 
 ### Special
+
+#### Location
+* `:lop[en]` - open
+* `:lcl[ose]` - close
+
 #### Quickfix
-* `:cope[n]`
-* `:ccl[ose]`
+* `:cope[n]` - open
+* `:ccl[ose]` - close
