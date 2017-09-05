@@ -36,3 +36,6 @@ Strings: [**i**/**a**]
 #### Quickfix
 * `:cope[n]` - open
 * `:ccl[ose]` - close
+
+### Utils
+* `ga`/`:as[cii] – get ASCII code of character under the cursor
