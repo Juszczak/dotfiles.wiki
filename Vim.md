@@ -38,4 +38,4 @@ Strings: [**i**/**a**]
 * `:ccl[ose]` - close
 
 ### Utils
-* `ga`/`:as[cii] – get ASCII code of character under the cursor
+* `ga`/`:as[cii]` – get ASCII code of character under the cursor
