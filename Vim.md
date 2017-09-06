@@ -1,10 +1,25 @@
 ### Normal
 * `gf` - _goto file_ 
+* `ciw` - change current word
+
+### Insert
+
+* `<C-h>` - delete back one character (backspace)
+* `<C-w>` - delete back one word
+* `<C-u>` - delete back to start of line
+
+* `<C-i>` - insert a tab
+* `<C-j>` - begin new line
+* `<C-m>` - enter
+* `<C-r> register` - insert the content of the `register` [[register|VimRegiters.md]] (`:help i_CTRL-R`)
+
+* `<C-t>` - insert one indent at the start of the current line
+* `<C-d>` - delete one indent at the start of the current line
+
 
 ### Visual
 
 HTML tags selection:
-
 * `vat` - _**a** **t**ag block_
 * `vit` - _**i**nner **t**ag block_
 
