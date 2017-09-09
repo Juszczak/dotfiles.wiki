@@ -35,6 +35,9 @@ Strings: [**i**/**a**]
 * `vi"` - select **i**nner `"string"`
 * `vi>`
 
+### Command
+* `:sort` - sort lines
+
 ### Fold [**z**]
 * `zf` - create **f**old (motion/visual)
 * `zF` - create **f**old (count)
