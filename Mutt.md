@@ -1,5 +1,3 @@
-# Mutt
-
-# Message
+### Message
 
 * `h` - toggle email header
