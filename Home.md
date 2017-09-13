@@ -1,4 +1,4 @@
-TOC:
-* [[Vim]]
-* [[Tmux]]
+* [[Bash]]
 * [[Mutt]]
+* [[Tmux]]
+* [[Vim]]
