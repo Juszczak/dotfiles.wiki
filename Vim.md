@@ -22,6 +22,7 @@
 HTML tags selection:
 * `vat` - _**a** **t**ag block_
 * `vit` - _**i**nner **t**ag block_
+* `"*y` - copy selection to system clipboard
 
 Code selection:
 * `vab` - **a** **b**lock with ()
