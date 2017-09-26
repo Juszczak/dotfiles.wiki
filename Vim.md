@@ -50,10 +50,14 @@ Strings: [**i**/**a**]
 #### Location
 * `:lop[en]` - open
 * `:lcl[ose]` - close
+* `:ln[ext] - next location list item
+* `:pn[ext] - previous location list item
 
 #### Quickfix
 * `:cope[n]` - open
 * `:ccl[ose]` - close
+* `:cn[ext]` - next quickfix file
+* `:cp[revious]` - previous quickfix file
 
 ### Utils
 * `ga`/`:as[cii]` – get ASCII code of character under the cursor
