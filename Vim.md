@@ -50,8 +50,8 @@ Strings: [**i**/**a**]
 #### Location
 * `:lop[en]` - open
 * `:lcl[ose]` - close
-* `:ln[ext] - next location list item
-* `:pn[ext] - previous location list item
+* `:ln[ext]` - next location list item
+* `:pn[ext]` - previous location list item
 
 #### Quickfix
 * `:cope[n]` - open
