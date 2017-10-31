@@ -65,9 +65,14 @@ Strings: [**i**/**a**]
 * `:cn[ext]` - next quickfix file
 * `:cp[revious]` - previous quickfix file
 
-### Utils
-* `ga`/`:as[cii]` – get ASCII code of character under the cursor
+#### Preview
+* `:pc[lose]` - close
 
-### Help
+#### Help
+* `:h[elp]` - open
+* `:helpc[lose]` - close
 * `<C-]>` - jump to quickref topic
 * `<C-t>` - go back to previous topic
+
+### Utils
+* `ga`/`:as[cii]` – get ASCII code of character under the cursor
