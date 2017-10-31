@@ -1,6 +1,10 @@
 ### Normal
 * `gf` - _goto file_ 
 * `ciw` - change current word
+* `viw` - select current word
+* `.` - repeat lasst insertion
+* `<C-o>` - jump to older location
+* `<C-i>` - jump to newer location
 
 ### Insert
 
@@ -11,11 +15,12 @@
 * `<C-i>` - insert a tab
 * `<C-j>` - begin new line
 * `<C-m>` - enter
-* `<C-r> register` - insert the content of the `register` [[register|VimRegiters.md]] (`:help i_CTRL-R`)
+* `<C-r>` - insert register [[register|VimRegiters.md]] (`:help i_CTRL-R`)
 
 * `<C-t>` - insert one indent at the start of the current line
 * `<C-d>` - delete one indent at the start of the current line
 
+* `<C-a>` - insert last inserted text
 
 ### Visual
 
@@ -62,3 +67,7 @@ Strings: [**i**/**a**]
 
 ### Utils
 * `ga`/`:as[cii]` – get ASCII code of character under the cursor
+
+### Help
+* `<C-]>` - jump to quickref topic
+* `<C-t> - go back to previous topic
