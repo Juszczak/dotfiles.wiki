@@ -70,4 +70,4 @@ Strings: [**i**/**a**]
 
 ### Help
 * `<C-]>` - jump to quickref topic
-* `<C-t> - go back to previous topic
+* `<C-t>` - go back to previous topic
